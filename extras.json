@@ -5730,5 +5730,26 @@
   "items": [
    "182fe2bc7dae704306e91457fe73eb92"
   ]
+ },
+ "gp-2026-22": {
+  "kind": "gp",
+  "year": 2026,
+  "n": 22,
+  "country": "Qatar",
+  "flag": null,
+  "poster": "9a83ed71e01f00802d8a46b724e81800",
+  "sponsor": "1ea0370cc7f727e3ab738f208ff6309f",
+  "trophy": "7af51c30d413224373a95b325513a276",
+  "winner": "01a0e86b5da8c34de0694690e3a785ac",
+  "practice": "b1f2bc1f4f4283236cea35f98b0c94c9",
+  "practice2": "650d122245b84d8ad97d8af814ce9079",
+  "practice3": "872059c290a9d396afefa14f34b8e1ec",
+  "qualifying": "4ff487a5f9e656725bd67903abe31aff",
+  "circuit": "2777722c0c09b2216ea2bb28e893e6a9",
+  "podium": [
+   "Kimi ANTONELLI",
+   "George RUSSELL",
+   "Oscar PIASTRI"
+  ]
  }
 }
