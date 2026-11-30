@@ -5751,5 +5751,16 @@
    "George RUSSELL",
    "Oscar PIASTRI"
   ]
+ },
+ "sp-pierre-gasly-2026-mx39hcht": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Pierre GASLY",
+  "year": 2026,
+  "number": "10",
+  "flag": "8b3d6863e808b632537bba0e32628009",
+  "imgs": [
+   "984a23745a2e9db65a12951ac3ddfd8d"
+  ]
  }
 }
