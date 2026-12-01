@@ -5855,5 +5855,19 @@
   "items": [
    "6919f4eedb3718535d332ad89b2ea3a7"
   ]
+ },
+ "spe-oscar-piastri-2025-81-3": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Oscar PIASTRI",
+  "year": 2025,
+  "n": "81",
+  "gi": 3,
+  "flag": "base",
+  "items": [
+   "bd2a83d08c2988c55fc58df7ba52e6a8",
+   "b1",
+   "b2"
+  ]
  }
 }
