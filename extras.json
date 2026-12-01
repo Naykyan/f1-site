@@ -5869,5 +5869,17 @@
    "b1",
    "b2"
   ]
+ },
+ "spe-oscar-piastri-2026-81-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Oscar PIASTRI",
+  "year": 2026,
+  "n": "81",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "aaf4a0589a3bec34b6f47f7233d69276"
+  ]
  }
 }
