@@ -5771,5 +5771,17 @@
   "imgs": [
    "9d775adb782c028d940abb1e67df87d5"
   ]
+ },
+ "spe-lando-norris-2026-4-2": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Lando NORRIS",
+  "year": 2026,
+  "n": "4",
+  "gi": 2,
+  "flag": "base",
+  "items": [
+   "256fa8fe0f67963dd24e27a3d77f67b8"
+  ]
  }
 }
