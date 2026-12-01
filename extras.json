@@ -5819,5 +5819,17 @@
   "items": [
    "d24f167902a07b31bd432857e6c8d2b3"
   ]
+ },
+ "spe-lando-norris-2025-4-2": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Lando NORRIS",
+  "year": 2025,
+  "n": "4",
+  "gi": 2,
+  "flag": "base",
+  "items": [
+   "06437480ab18748c8613891b0024c5cb"
+  ]
  }
 }
