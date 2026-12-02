@@ -5930,5 +5930,16 @@
   "items": [
    "a7a116ceb7b908538916a678a85051e7"
   ]
+ },
+ "sp-lando-norris-2026-mx5ng7bd": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Lando NORRIS",
+  "year": 2026,
+  "number": "4",
+  "flag": "f41f8e15f1bff265040e6fc5581db6ee",
+  "imgs": [
+   "190439a8bb3c8ca0630466ffe67c72be"
+  ]
  }
 }
