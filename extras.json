@@ -5965,5 +5965,17 @@
   "items": [
    "aeba182ff70d65a34622952331cc0f5d"
   ]
+ },
+ "spe-isack-hadjar-2025-6-2": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Isack HADJAR",
+  "year": 2025,
+  "n": "6",
+  "gi": 2,
+  "flag": "base",
+  "items": [
+   "b912b539ff99576490fc762eb9f7fa50"
+  ]
  }
 }
