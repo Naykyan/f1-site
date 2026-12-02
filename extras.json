@@ -5953,5 +5953,17 @@
   "items": [
    "af42feec3dac441fa55c2046a1397c8d"
   ]
+ },
+ "spe-carlos-sainz-2025-55-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Carlos SAINZ",
+  "year": 2025,
+  "n": "55",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "aeba182ff70d65a34622952331cc0f5d"
+  ]
  }
 }
