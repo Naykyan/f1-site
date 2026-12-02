@@ -5893,5 +5893,17 @@
   "items": [
    "fbb42809b8a949037d1ea6b2b415b955"
   ]
+ },
+ "spe-alexander-albon-2025-23-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Alexander ALBON",
+  "year": 2025,
+  "n": "23",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "0b93d31a4c7e8d159045bcd9c413414c"
+  ]
  }
 }
