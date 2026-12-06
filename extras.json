@@ -6013,5 +6013,16 @@
   "items": [
    "985dd4f2d163f04d0b389c4118dc2834"
   ]
+ },
+ "sp-george-russell-2025-mxbtcpj9": {
+  "kind": "special",
+  "t": "driver",
+  "name": "George RUSSELL",
+  "year": 2025,
+  "number": "63",
+  "flag": "b4e4ea747caedff731e2213c8d8447e8",
+  "imgs": [
+   "f7a6659c940a68860d5f979e9954160e"
+  ]
  }
 }
