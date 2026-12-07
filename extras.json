@@ -6060,5 +6060,26 @@
   "items": [
    "3200d556e28e19afe58e9017fe1bd7ea"
   ]
+ },
+ "gp-2026-23": {
+  "kind": "gp",
+  "year": 2026,
+  "n": 23,
+  "country": "Abou Dhabi",
+  "flag": null,
+  "poster": "affaa80dc7d37feb95e8628ff006c6a4",
+  "sponsor": "4bc8484cfb25971fb968e52265f9b7f7",
+  "trophy": null,
+  "winner": "60454115c679951a981dcede6ccc5335",
+  "practice": "657ce6fb98890de0e009d677b6b39a8f",
+  "practice2": "c4387a001ee86ccd75eb40fff687d7e0",
+  "practice3": "244e7d09d31bf8108d15c40e0e3fe57c",
+  "qualifying": "22fafb6ed5e83a95f443f6aa0807d85b",
+  "circuit": "69bb642fd69056b2a705754c9990faa1",
+  "podium": [
+   "Max VERSTAPPEN",
+   "Oscar PIASTRI",
+   "Kimi ANTONELLI"
+  ]
  }
 }
