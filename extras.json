@@ -6081,5 +6081,16 @@
    "Oscar PIASTRI",
    "Kimi ANTONELLI"
   ]
+ },
+ "sp-pierre-gasly-2026-mxdjwz92": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Pierre GASLY",
+  "year": 2026,
+  "number": "10",
+  "flag": "b0f2bba7d8d05f8c786099f4fdd36719",
+  "imgs": [
+   "de76d5454e8108b5ddbfafbb03b32e02"
+  ]
  }
 }
