@@ -6114,5 +6114,16 @@
   "imgs": [
    "e928be33491da95a6c42ff1c29dcf38e"
   ]
+ },
+ "sp-alexander-albon-2026-mxdjyq7v": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Alexander ALBON",
+  "year": 2026,
+  "number": "23",
+  "flag": "a3290d4d64bb61242b06f33e595be383",
+  "imgs": [
+   "22d9ee071de69977a17fa6818b9bc433"
+  ]
  }
 }
