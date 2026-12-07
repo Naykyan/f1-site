@@ -6103,5 +6103,16 @@
   "imgs": [
    "87af77a15c0018b3223be8bf719be4fb"
   ]
+ },
+ "sp-isack-hadjar-2026-mxdjy6pa": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Isack HADJAR",
+  "year": 2026,
+  "number": "6",
+  "flag": "5884671e255139691b8d261b8fc5ec14",
+  "imgs": [
+   "e928be33491da95a6c42ff1c29dcf38e"
+  ]
  }
 }
