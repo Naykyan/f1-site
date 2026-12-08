@@ -6150,5 +6150,17 @@
    "b1",
    "b2"
   ]
+ },
+ "spe-kimi-antonelli-2025-12-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Kimi ANTONELLI",
+  "year": 2025,
+  "n": "12",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "71164b95ff068f2654c546206807a4ac"
+  ]
  }
 }
