@@ -6173,5 +6173,17 @@
   "items": [
    "155eb154c0e472b442ae0d10c9940bf4"
   ]
+ },
+ "spe-kimi-antonelli-2026-12-2": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Kimi ANTONELLI",
+  "year": 2026,
+  "n": "12",
+  "gi": 2,
+  "flag": "base",
+  "items": [
+   "699dd2cf8ddbbe55cf859d87754e33ff"
+  ]
  }
 }
