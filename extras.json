@@ -6197,5 +6197,17 @@
   "items": [
    "ce38063d0bd94c019544f17f4f6ee468"
   ]
+ },
+ "spe-esteban-ocon-2025-31-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Esteban OCON",
+  "year": 2025,
+  "n": "31",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "fa7d5d84e1dd9d940245db207aff8a6c"
+  ]
  }
 }
