@@ -6233,5 +6233,17 @@
   "items": [
    "b05c8e68f6dabecb2d9ff825428d9bf7"
   ]
+ },
+ "spe-oliver-bearman-2026-87-0": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Oliver BEARMAN",
+  "year": 2026,
+  "n": "87",
+  "gi": 0,
+  "flag": "base",
+  "items": [
+   "dcadb367d27d45239210544933155c54"
+  ]
  }
 }
