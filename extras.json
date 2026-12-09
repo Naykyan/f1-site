@@ -6269,5 +6269,16 @@
   "items": [
    "b7a471c3e2255ff5068da5b6c1e8d3f7"
   ]
+ },
+ "sp-lewis-hamilton-2025-mxg17hvc": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Lewis HAMILTON",
+  "year": 2025,
+  "number": "44",
+  "flag": "28fb752b53ad16d6d4074368162b936b",
+  "imgs": [
+   "a204920292b1679c682f1fcaadf73954"
+  ]
  }
 }
