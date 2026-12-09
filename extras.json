@@ -6257,5 +6257,19 @@
   "items": [
    "a7e32900724d0634737c94ceeee5f562"
   ]
+ },
+ "spe-lewis-hamilton-2025-44-3": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Lewis HAMILTON",
+  "year": 2025,
+  "n": "44",
+  "gi": 3,
+  "flag": "base",
+  "items": [
+   "b7a471c3e2255ff5068da5b6c1e8d3f7",
+   "b1",
+   "b2"
+  ]
  }
 }
