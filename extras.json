@@ -6314,5 +6314,16 @@
   "items": [
    "b14f7d7662b1f39cd54a543db5b37194"
   ]
+ },
+ "sp-oscar-piastri-2025-mxool64m": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Oscar PIASTRI",
+  "year": 2025,
+  "number": "81",
+  "flag": "1647e082ea04f191994854ada35d73a8",
+  "imgs": [
+   "6e9b53943afc1d410a6d67b5c34d70d3"
+  ]
  }
 }
