@@ -6385,5 +6385,19 @@
   "items": [
    "d61f0a23a97d253499cc8f3c056a9767"
   ]
+ },
+ "spe-yuki-tsunoda-2025-22-2": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Yuki TSUNODA",
+  "year": 2025,
+  "n": "22",
+  "gi": 2,
+  "flag": "base",
+  "items": [
+   "9b65515516b8174e953e2dbcda2c1eb6",
+   "b1",
+   "b2"
+  ]
  }
 }
