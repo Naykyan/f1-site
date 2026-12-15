@@ -6420,5 +6420,17 @@
   "items": [
    "e89189f403054c2fb4285efab5606ab9"
   ]
+ },
+ "spe-pierre-gasly-2025-10-3": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Pierre GASLY",
+  "year": 2025,
+  "n": "10",
+  "gi": 3,
+  "flag": "base",
+  "items": [
+   "89314819214124e1ab0054687dd5cbc8"
+  ]
  }
 }
