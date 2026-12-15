@@ -6337,5 +6337,17 @@
   "items": [
    "c09850b1455cf3b91ef6938fac72a5a4"
   ]
+ },
+ "spe-max-verstappen-2025-33-0": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Max VERSTAPPEN",
+  "year": 2025,
+  "n": "33",
+  "gi": 0,
+  "flag": "base",
+  "items": [
+   "093404a273aaf47d25daa5ba03b53091"
+  ]
  }
 }
