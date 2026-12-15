@@ -6408,5 +6408,17 @@
   "imgs": [
    "e32676db84f41a9cb0fd272f11252f1e"
   ]
+ },
+ "spe-oliver-bearman-2025-87-0": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Oliver BEARMAN",
+  "year": 2025,
+  "n": "87",
+  "gi": 0,
+  "flag": "base",
+  "items": [
+   "e89189f403054c2fb4285efab5606ab9"
+  ]
  }
 }
