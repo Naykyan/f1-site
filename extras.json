@@ -6397,5 +6397,16 @@
   "items": [
    "9b65515516b8174e953e2dbcda2c1eb6"
   ]
+ },
+ "sp-yuki-tsunoda-2025-mxorvtce": {
+  "kind": "special",
+  "t": "driver",
+  "name": "Yuki TSUNODA",
+  "year": 2025,
+  "number": "22",
+  "flag": "e895613cb757738914b0ad826e36cf20",
+  "imgs": [
+   "e32676db84f41a9cb0fd272f11252f1e"
+  ]
  }
 }
