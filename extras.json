@@ -6432,5 +6432,17 @@
   "items": [
    "89314819214124e1ab0054687dd5cbc8"
   ]
+ },
+ "spe-franco-colapinto-2025-43-0": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Franco COLAPINTO",
+  "year": 2025,
+  "n": "43",
+  "gi": 0,
+  "flag": "base",
+  "items": [
+   "c318a8d68f5744c5d026d40d65b12048"
+  ]
  }
 }
