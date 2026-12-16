@@ -6480,5 +6480,17 @@
   "items": [
    "ab493e23277904062197bcbede72789d"
   ]
+ },
+ "spe-fernando-alonso-2025-14-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Fernando ALONSO",
+  "year": 2025,
+  "n": "14",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "6e97a38a19055a3f41cdc2554813b4eb"
+  ]
  }
 }
