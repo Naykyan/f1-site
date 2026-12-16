@@ -6492,5 +6492,17 @@
   "items": [
    "6e97a38a19055a3f41cdc2554813b4eb"
   ]
+ },
+ "spe-liam-lawson-2025-30-0": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Liam LAWSON",
+  "year": 2025,
+  "n": "30",
+  "gi": 0,
+  "flag": "base",
+  "items": [
+   "3e250515e9e713713db6ea36111cf9a8"
+  ]
  }
 }
