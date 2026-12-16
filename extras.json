@@ -6456,5 +6456,17 @@
   "items": [
    "728e28e5e5fa04ca15dd1d943acb4aff"
   ]
+ },
+ "spe-lance-stroll-2025-18-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Lance STROLL",
+  "year": 2025,
+  "n": "18",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "86a3be46d42a066428ff950081e0930f"
+  ]
  }
 }
