@@ -6542,5 +6542,17 @@
   "items": [
    "9acb88ac806cd74ed96fe4ba8e48142c"
   ]
+ },
+ "spe-nico-hulkenberg-2025-27-1": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Nico HULKENBERG",
+  "year": 2025,
+  "n": "27",
+  "gi": 1,
+  "flag": "base",
+  "items": [
+   "d29f6479e43bc1c0ba601ebce3f2ab4b"
+  ]
  }
 }
