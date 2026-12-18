@@ -6518,5 +6518,17 @@
    "b1",
    "b2"
   ]
+ },
+ "spe-gabriel-bortoleto-2025-5-0": {
+  "kind": "spedit",
+  "t": "driver",
+  "name": "Gabriel BORTOLETO",
+  "year": 2025,
+  "n": "5",
+  "gi": 0,
+  "flag": "base",
+  "items": [
+   "4f0206c8e0760f7855d716a60f654d21"
+  ]
  }
 }
